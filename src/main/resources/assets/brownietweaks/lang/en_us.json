@@ -1,0 +1,13 @@
+{
+  "itemGroup.brownietweaks": "Example Mod Tab",
+  "block.brownietweaks.example_block": "Example Block",
+  "item.brownietweaks.example_item": "Example Item",
+
+  "brownietweaks.configuration.title": "Brownie Tweaks Configs",
+  "brownietweaks.configuration.section.brownietweaks.common.toml": "Brownie Tweaks Configs",
+  "brownietweaks.configuration.section.brownietweaks.common.toml.title": "Brownie Tweaks Configs",
+  "brownietweaks.configuration.items": "Item List",
+  "brownietweaks.configuration.logDirtBlock": "Log Dirt Block",
+  "brownietweaks.configuration.magicNumberIntroduction": "Magic Number Text",
+  "brownietweaks.configuration.magicNumber": "Magic Number"
+}
